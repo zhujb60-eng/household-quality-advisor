@@ -2,6 +2,8 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Agent Skill](https://img.shields.io/badge/format-Agent%20Skill-6e56cf.svg)](SKILL.md) [![English](https://img.shields.io/badge/README-English-blue.svg)](#english)
 
+![家庭日用品品质顾问](docs/social-preview.png)
+
 **让任何大模型像懂行的买手一样，帮你挑日用品。** 它先问最关键的一件事，再按价位分档给出五个左右型号、参考品质分和价格参考，几分钟出单，还记得你家的情况。
 
 **不用装、不用注册**：打开 [PROMPT.md](PROMPT.md)，把中间那段全部复制，粘贴给任何一个 AI（ChatGPT、豆包、Kimi、元宝、DeepSeek……），然后说「帮我看看牙膏买哪个」。
