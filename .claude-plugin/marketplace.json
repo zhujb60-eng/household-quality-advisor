@@ -1,0 +1,16 @@
+{
+  "name": "zhujb60-eng-skills",
+  "description": "zhujb60-eng 的 Agent 技能与插件 | Agent skills and plugins by zhujb60-eng",
+  "owner": {
+    "name": "zhujb60-eng",
+    "url": "https://github.com/zhujb60-eng"
+  },
+  "plugins": [
+    {
+      "name": "household-quality-advisor",
+      "source": "./",
+      "description": "先问关键的一件事，再按价位分档给出日用品型号、参考品质分和价格参考 | A savvy buyer's advisor for everyday household goods",
+      "category": "productivity"
+    }
+  ]
+}

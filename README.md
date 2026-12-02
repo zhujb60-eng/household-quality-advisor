@@ -39,11 +39,20 @@
 
 **方式二：Claude Code**
 
-```bash
-git clone https://github.com/zhujb60-eng/household-quality-advisor.git ~/.claude/skills/household-quality-advisor
+在会话里输入一条命令（Claude Code 2.1.275 及以上）：
+
+```text
+/plugin install household-quality-advisor --marketplace zhujb60-eng/household-quality-advisor
 ```
 
-开一个新会话，说「帮我看看抽纸买哪个」。Windows 的 PowerShell 里把 `~` 换成 `$HOME`。
+版本更旧的，分两步：
+
+```bash
+claude plugin marketplace add zhujb60-eng/household-quality-advisor
+claude plugin install household-quality-advisor@zhujb60-eng-skills
+```
+
+也可以直接克隆到技能目录：`git clone https://github.com/zhujb60-eng/household-quality-advisor.git ~/.claude/skills/household-quality-advisor`（PowerShell 里把 `~` 换成 `$HOME`）。装好后说「帮我看看抽纸买哪个」。
 
 **方式三：其他支持 Agent Skills 的 AI 工具**
 把整个文件夹放进那个工具的 skills 目录。
@@ -81,13 +90,20 @@ Why not just ask an LLM directly? A direct answer returns popular brands. This s
 
 Quick start, no install: copy the middle section of [PROMPT.en.md](PROMPT.en.md) into any AI chat and say what you want to buy.
 
-Claude Code:
+Claude Code (v2.1.275 or later), inside a session:
 
-```bash
-git clone https://github.com/zhujb60-eng/household-quality-advisor.git ~/.claude/skills/household-quality-advisor
+```text
+/plugin install household-quality-advisor --marketplace zhujb60-eng/household-quality-advisor
 ```
 
-Other agents that support the Agent Skills format: put the folder in their skills directory.
+Older versions:
+
+```bash
+claude plugin marketplace add zhujb60-eng/household-quality-advisor
+claude plugin install household-quality-advisor@zhujb60-eng-skills
+```
+
+Or clone it into the skills directory: `git clone https://github.com/zhujb60-eng/household-quality-advisor.git ~/.claude/skills/household-quality-advisor`. Other agents that support the Agent Skills format: put the folder in their skills directory.
 
 The Chinese prompt ([PROMPT.md](PROMPT.md)) is the source; the English one is its translation. Judgements are the model's own — the skill is a method, not a product database. No orders, no affiliate links, no guarantees. Quality scores are relative buyer's scores, not official ratings; prices are informed estimates.
 

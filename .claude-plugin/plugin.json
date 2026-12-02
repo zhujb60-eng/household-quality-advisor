@@ -1,0 +1,21 @@
+{
+  "name": "household-quality-advisor",
+  "version": "1.0.0",
+  "description": "先问关键的一件事，再按价位分档给出日用品型号、参考品质分和价格参考，几分钟出单。Turn any LLM into a savvy buyer for everyday household goods.",
+  "author": {
+    "name": "zhujb60-eng",
+    "url": "https://github.com/zhujb60-eng"
+  },
+  "homepage": "https://github.com/zhujb60-eng/household-quality-advisor#readme",
+  "repository": "https://github.com/zhujb60-eng/household-quality-advisor",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "claude-code",
+    "shopping",
+    "household",
+    "daily-essentials",
+    "llm-prompts",
+    "chinese"
+  ]
+}
