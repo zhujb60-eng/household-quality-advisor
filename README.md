@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Agent Skill](https://img.shields.io/badge/format-Agent%20Skill-6e56cf.svg)](SKILL.md) [![English](https://img.shields.io/badge/README-English-blue.svg)](#english)
 
-![家庭日用品品质顾问](docs/social-preview.png)
+![家庭日用品品质顾问](docs/banner.png)
 
 **让任何大模型像懂行的买手一样，帮你挑日用品。** 它先问最关键的一件事，再按品质分档给出十个左右型号——档次就是品质分的区间；利润厚的行业，还有几款知名度低的高质量牌子——每款带参考品质分和性价比，几分钟出单，还记得你家的情况。
 
