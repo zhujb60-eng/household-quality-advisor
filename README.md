@@ -22,17 +22,18 @@
 
 读者只说了一句：「买面膜」。它没有直接答，先问了一件最要紧的事：「敷面膜的人，皮肤有没有容易泛红、刺痛、发痒过敏这类敏感情况？」读者答：「敏感肌」。
 
-| 档次 | 型号 | 品质分（满分 10） | 比上一行多了什么 | 性价比（同档里比） |
-|---|---|---|---|---|
-| 中档（7.0–7.9） | 薇诺娜 舒敏保湿丝滑面贴膜 | 7.3 | — | 划算 |
-| 中档（7.0–7.9） | 绽妍 皮肤修护敷料〔知名度低：和敷尔佳白膜同类，都是无菌的医用敷料，主料都是透明质酸钠（玻尿酸）〕 | 7.6 | 换了做法：无菌生产的医用敷料，配料最简单，不给皮肤添额外的东西；少了马齿苋这类舒缓料 | 划算 |
-| 中高档（8.0–8.4） | 珂润 润浸保湿面部面膜 | 8.1 | 用料升一级：加了神经酰胺，偏干的敏感肌更对路 | 适中 |
-| 中高档（8.0–8.4） | 玉泽 积雪草舒缓修护冻干面膜 | 8.3 | 做法升一级：整片是冻干的，用前现泡开，不靠防腐剂保存；主料积雪草，对着泛红去的 | 看用途 |
-| 高档（8.5–9.0） | 创福康 医用胶原贴敷料〔知名度低：皮肤科用了多年的老牌子〕 | 8.7 | 用料升一级：胶原（从动物组织提取），修护皮肤的档次比单补水的玻尿酸高；无菌单片 | 看用途 |
-| 高档（8.5–9.0） | 可复美 类人胶原蛋白敷料 | 8.7 | 同级，换了胶原的来源：发酵做出来的重组胶原，不来自动物；比上一款好买 | 看用途 |
-| 高档（8.5–9.0） | 理肤泉 B5 多效保湿修复面膜 | 8.7 | 同级，换一种路子：不用胶原，用泛醇（维生素原 B5）加积雪草苷；做法是普通贴片，不是无菌敷料 | 偏贵 |
+| 序号 | 档次 | 型号 | 品质分（满分 10） | 比上一行多了什么 | 性价比（同档里比） |
+|---|---|---|---|---|---|
+| — | 参照·品质门槛（刚够得着进单） | 蜜浓（MINON）氨基酸保湿面膜 | 6 | — | 只作参照 |
+| 1 | 中档（7.0–7.9） | 薇诺娜 舒敏保湿丝滑面贴膜 | 7.3 | 比门槛多了马齿苋、青刺果油这类舒缓料，轻微泛红时用得上 | 划算 |
+| 2 | 中档（7.0–7.9） | 绽妍 皮肤修护敷料〔知名度低：和敷尔佳白膜同类，都是无菌的医用敷料，主料都是透明质酸钠（玻尿酸）〕 | 7.6 | 换了做法：无菌生产的医用敷料，配料最简单，不给皮肤添额外的东西；少了马齿苋这类舒缓料 | 划算 |
+| 3 | 中高档（8.0–8.4） | 珂润 润浸保湿面部面膜 | 8.1 | 用料升一级：加了神经酰胺，偏干的敏感肌更对路 | 适中 |
+| 4 | 中高档（8.0–8.4） | 玉泽 积雪草舒缓修护冻干面膜 | 8.3 | 做法升一级：整片是冻干的，用前现泡开，不靠防腐剂保存；主料积雪草，对着泛红去的 | 看用途 |
+| 5 | 高档（8.5–9.0） | 创福康 医用胶原贴敷料〔知名度低：皮肤科用了多年的老牌子〕 | 8.7 | 用料升一级：胶原（从动物组织提取），修护皮肤的档次比单补水的玻尿酸高；无菌单片 | 看用途 |
+| 6 | 高档（8.5–9.0） | 可复美 类人胶原蛋白敷料 | 8.7 | 同级，换了胶原的来源：发酵做出来的重组胶原，不来自动物；比上一款好买 | 看用途 |
+| 7 | 高档（8.5–9.0） | 理肤泉 B5 多效保湿修复面膜 | 8.7 | 同级，换一种路子：不用胶原，用泛醇（维生素原 B5）加积雪草苷；做法是普通贴片，不是无菌敷料 | 偏贵 |
 
-它的判断是：敏感肌买面膜只认两件事——补水、不刺激。平时补水用中档就够；高档留给泛红脱皮、做完医美项目后的那几天，而且先该做的是把次数降到一周 1–2 次。完整的一张单在 [examples/面膜-敏感肌.md](examples/面膜-敏感肌.md)，里面还有内行才知道的六条，比如不存在「械字号面膜」、成分表里先看有没有香精和酒精。
+它的判断是：敏感肌买面膜只认两件事——补水、不刺激。平时补水用中档就够；高档留给泛红脱皮、做完医美项目后的那几天，而且先该做的是把次数降到一周 1–2 次。表的第一行是门槛参照，不是推荐；天花板这次没有立——胶原敷料已经接近做到头，它照实写了，没有硬凑一款。完整的一张单在 [examples/面膜-敏感肌.md](examples/面膜-敏感肌.md)，里面还有内行才知道的六条，比如不存在「械字号面膜」、成分表里先看有没有香精和酒精。
 
 ## 怎么用
 
@@ -65,8 +66,8 @@ claude plugin install household-quality-advisor@zhujb60-eng-skills
 
 1. **先问**：只问最关键的一件事——谁用、有没有特殊情况。客户话里已经听得出来的，不再问。
 2. **想**：只看品类。站在配方师、品控、检验员、采购的角度，把原料、配方、工艺、质控与代工、真假与渠道、检测报告、规格与虚标、标准高低、营销与溢价、用法与适配、价格与促销这十一面过一遍，找出真正要紧的几面。广告里也在说的「卖点」不算。
-3. **挑**：对着这家人的回答，挑十个左右型号。档次按品质分划。行业利润薄就都挑大牌；利润厚，就在中档和中高档放两三款知名度低的高质量牌子，品质相当、价格更低。每款一个参考品质分，分差要和实际差距对得上——实实在在多的拉开，只多了口感、包装的挤拢。
-4. **记**：客户同意后把这家人的情况记进家庭档案，下次不用重说。
+3. **挑**：对着这家人的回答，挑十个左右型号。档次按品质分划。行业利润薄就都挑大牌；利润厚，就在中档和中高档放两三款知名度低的高质量牌子，品质相当、价格更低。每款一个参考品质分，分差要和实际差距对得上——实实在在多的拉开，只多了口感、包装的挤拢。表的第一行和最后一行只作参照：品质门槛那款刚够得着进这张单，记 6 分；品质天花板那款做到头，记 10 分；哪一把说不出有把握的一款就不放。客户一眼看清自己选的在什么位置。推荐的款从低到高带序号。
+4. **记**：单子末尾问一句要不要把这家人的情况记进家庭档案，下次不用重说；同时留三个下一步——回一个号细讲这款，多回几个号帮你比，想知道同档里还有哪些跟它打擂台就直接问。
 
 - 判断全靠模型自己的见识。流程不替它判断，不带任何模型接口，也不带产品数据库——换一个模型照样跑，模型越强效果越好。
 - 默认不联网，几分钟出单；你让它查现价时它才查。
@@ -87,8 +88,8 @@ Why not just ask an LLM directly? A direct answer returns popular brands. This s
 
 1. **Ask** the key question first (who uses it, any sensitivity).
 2. **Think** like an insider: where quality is actually decided in the category, and where the pitfalls are.
-3. **Pick** ten or so products in quality tiers — in thin-margin industries it sticks to big brands, and in high-margin ones it adds a few little-known, high-quality brands in the mid tiers — with a relative quality score and a value-for-money call so you can see what the extra money buys.
-4. **Remember** the household in a small profile file.
+3. **Pick** ten or so products in quality tiers — in thin-margin industries it sticks to big brands, and in high-margin ones it adds a few little-known, high-quality brands in the mid tiers — with a relative quality score and a value-for-money call so you can see what the extra money buys. The first and last rows of the table are for reference only: the quality threshold — the lowest level that makes this list — at 6, and the quality ceiling, the best-made product in the category, at 10 (whichever one can't be named with confidence is left out), so you can see where your picks sit. The picks are numbered from the lowest score up.
+4. **Remember**: the list ends by asking whether to save the household to a small profile file for next time, and offers the next step — reply with one number to have a product walked through, several numbers to compare them, or just ask to see which products in the same tier rival it.
 
 Quick start, no install: copy the middle section of [PROMPT.en.md](PROMPT.en.md) into any AI chat and say what you want to buy.
 

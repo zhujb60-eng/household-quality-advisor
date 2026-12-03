@@ -1,6 +1,6 @@
 {
   "name": "household-quality-advisor",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "先问关键的一件事，再按品质分档给出日用品型号、参考品质分和性价比，几分钟出单。Turn any LLM into a savvy buyer for everyday household goods.",
   "author": {
     "name": "zhujb60-eng",
