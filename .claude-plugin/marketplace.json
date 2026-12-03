@@ -9,7 +9,7 @@
     {
       "name": "household-quality-advisor",
       "source": "./",
-      "description": "先问关键的一件事，再按价位分档给出日用品型号、参考品质分和价格参考 | A savvy buyer's advisor for everyday household goods",
+      "description": "先问关键的一件事，再按品质分档给出日用品型号、参考品质分和性价比 | A savvy buyer's advisor for everyday household goods",
       "category": "productivity"
     }
   ]
